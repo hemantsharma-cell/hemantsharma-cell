@@ -1,16 +1,33 @@
-## Hi there 👋
+Hi, I'm Hemant Sharma 👋
+Aspiring SOC Analyst | Backend Automation Specialist
+Currently pursuing a B.Tech in Computer Science & AI with a strong foundation in Electrical Engineering. I focus on bridging the gap between infrastructure monitoring and automated security response.
 
-<!--
-**hemantsharma-cell/hemantsharma-cell** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🛡️ Security & Engineering Focus
 
-Here are some ideas to get you started:
+Security Automation: Developing Python-based pipelines to integrate vulnerability scanners with active defense systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+AI for Security: Engineering ranking systems to reduce alert fatigue and prioritize high-risk incidents.
+
+
+Network Defense: Proficient in packet analysis, enterprise networking, and Linux server administration.
+
+🚀 Global Competition & Certifications
+
+Ranked 476/1014 in HackTheBox University CTF 2025.
+
+
+Top 20 Competitor in AWS Skills to Jobs CTF.
+
+
+Certified: Google IT Automation, CCNA, Fortinet, and Red Hat Linux Fundamentals.
+
+🛠️ Technical Stack
+
+Languages: Python (Flask/FastAPI), SQL, Bash.
+
+
+Defense: Snort, OpenVAS, Splunk, Wireshark, Kali Linux.
+
+
+Infrastructure: Windows Server, Active Directory, TCP/IP, DNS/DHCP.
